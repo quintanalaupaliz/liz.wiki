@@ -3,5 +3,6 @@ un cepillo inteligente que mediante un sensor sabe si los dientes están bien ce
 
 
 integrantes:
-liz quintana laupa
-liz meliza utani anca
+
+ *  liz quintana laupa
+ *  liz meliza utani anca
